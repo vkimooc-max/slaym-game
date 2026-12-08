@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <filter id="softGoldGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur" />
+      <feFlood flood-color="#FFAE00" flood-opacity="0.45" result="color" />
+      <feComposite in="color" in2="blur" operator="in" result="glow" />
+      <feMerge>
+        <feMergeNode in="glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <linearGradient id="outerStrokeGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#D48817" />
+      <stop offset="50%" stop-color="#B06509" />
+      <stop offset="100%" stop-color="#8A4803" />
+    </linearGradient>
+
+    
+    <linearGradient id="bevel1" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFF59D" />
+      <stop offset="30%" stop-color="#FFD54F" />
+      <stop offset="70%" stop-color="#E69512" />
+      <stop offset="100%" stop-color="#B56506" />
+    </linearGradient>
+
+    
+    <linearGradient id="grooveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5A614" />
+      <stop offset="50%" stop-color="#C97308" />
+      <stop offset="100%" stop-color="#9E5203" />
+    </linearGradient>
+
+    
+    <linearGradient id="innerRim" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFE0" />
+      <stop offset="40%" stop-color="#FFE566" />
+      <stop offset="80%" stop-color="#F5A316" />
+      <stop offset="100%" stop-color="#FFD54F" />
+    </linearGradient>
+
+    
+    <linearGradient id="f1_topL" x1="80%" y1="10%" x2="20%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFD6" />
+      <stop offset="55%" stop-color="#FFE366" />
+      <stop offset="100%" stop-color="#F7B32B" />
+    </linearGradient>
+    <linearGradient id="f2_topR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD43B" />
+      <stop offset="60%" stop-color="#F29F13" />
+      <stop offset="100%" stop-color="#D97E07" />
+    </linearGradient>
+    <linearGradient id="f3_rightT" x1="10%" y1="20%" x2="90%" y2="80%">
+      <stop offset="0%" stop-color="#FFF59E" />
+      <stop offset="65%" stop-color="#FFCA28" />
+      <stop offset="100%" stop-color="#E8920C" />
+    </linearGradient>
+    <linearGradient id="f4_rightB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EB940E" />
+      <stop offset="100%" stop-color="#C46B04" />
+    </linearGradient>
+    <linearGradient id="f5_botR_T" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFCF33" />
+      <stop offset="100%" stop-color="#E08609" />
+    </linearGradient>
+    <linearGradient id="f6_botR_B" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D67A08" />
+      <stop offset="100%" stop-color="#B05903" />
+    </linearGradient>
+    <linearGradient id="f7_botL_B" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5A614" />
+      <stop offset="100%" stop-color="#C97006" />
+    </linearGradient>
+    <linearGradient id="f8_botL_T" x1="100%" y1="20%" x2="0%" y2="80%">
+      <stop offset="0%" stop-color="#FFE059" />
+      <stop offset="100%" stop-color="#E38D0B" />
+    </linearGradient>
+    <linearGradient id="f9_leftB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7AC19" />
+      <stop offset="100%" stop-color="#CC7206" />
+    </linearGradient>
+    <linearGradient id="f10_leftT" x1="90%" y1="90%" x2="10%" y2="10%">
+      <stop offset="0%" stop-color="#FFE159" />
+      <stop offset="60%" stop-color="#FFF7B2" />
+      <stop offset="100%" stop-color="#FFD23F" />
+    </linearGradient>
+
+    
+    <radialGradient id="twinkle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE066" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#FFC107" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFB300" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <g>
+    <path d="M372 88 Q375 112 399 115 Q375 118 372 142 Q369 118 345 115 Q369 112 372 88 Z" fill="url(#twinkle)" />
+    <path d="M138 114 Q140 128 154 130 Q140 132 138 146 Q136 132 122 130 Q136 128 138 114 Z" fill="url(#twinkle)" />
+    <path d="M82 318 Q85 336 103 339 Q85 342 82 360 Q79 342 61 339 Q79 336 82 318 Z" fill="url(#twinkle)" />
+    <path d="M426 314 Q428 330 444 332 Q428 334 426 350 Q424 334 408 332 Q424 330 426 314 Z" fill="url(#twinkle)" />
+    <circle cx="156" cy="92" r="3" fill="#FFD54F" opacity="0.7" />
+    <circle cx="328" cy="88" r="2.5" fill="#FFD54F" opacity="0.6" />
+    <circle cx="408" cy="145" r="4" fill="#FFD54F" opacity="0.6" />
+    <circle cx="52" cy="296" r="4" fill="#FFD54F" opacity="0.5" />
+    <circle cx="304" cy="466" r="4" fill="#FFCA28" opacity="0.7" />
+    <circle cx="278" cy="442" r="2.5" fill="#FFD54F" opacity="0.5" />
+  </g>
+
+  <g filter="url(#softGoldGlow)">
+    
+    <path d="M256 45 
+             C268 45, 278 52, 283 63 L325 153 L424 168 
+             C444 171, 452 195, 438 209 L366 279 L383 378 
+             C386 398, 365 413, 347 404 L256 356 L165 404 
+             C147 413, 126 398, 129 378 L146 279 L74 209 
+             C60 195, 68 171, 88 168 L187 153 L229 63 
+             C234 52, 244 45, 256 45 Z" fill="url(#outerStrokeGrad)" />
+
+    
+    <path d="M256 54 
+             C265 54, 272 59, 276 68 L319 160 L421 175 
+             C436 177, 442 195, 431 206 L357 277 L375 379 
+             C377 394, 362 405, 348 398 L256 349 L164 398 
+             C150 405, 135 394, 137 379 L155 277 L81 206 
+             C70 195, 76 177, 91 175 L193 160 L236 68 
+             C240 59, 247 54, 256 54 Z" fill="url(#bevel1)" />
+
+    
+    <path d="M256 75 
+             C261 75, 265 78, 268 83 L307 167 L400 181 
+             C409 182, 413 193, 406 200 L339 266 L355 358 
+             C357 367, 347 374, 339 369 L256 325 L173 369 
+             C165 374, 155 367, 157 358 L173 266 L106 200 
+             C99 193, 103 182, 112 181 L205 167 L244 83 
+             C247 78, 251 75, 256 75 Z" fill="url(#grooveGrad)" />
+
+    
+    <path d="M256 89 
+             C259 89, 262 91, 264 94 L301 173 L388 186 
+             C394 187, 397 194, 392 199 L329 260 L344 347 
+             C345 353, 338 358, 333 355 L256 314 L179 355 
+             C174 358, 167 353, 168 347 L183 260 L120 199 
+             C115 194, 118 187, 124 186 L211 173 L248 94 
+             C250 91, 253 89, 256 89 Z" fill="url(#innerRim)" />
+
+    
+    
+    <polygon points="256,96 256,258 214,178" fill="url(#f1_topL)" />
+    <polygon points="256,96 298,178 256,258" fill="url(#f2_topR)" />
+    
+    <polygon points="386,192 256,258 298,178" fill="url(#f3_rightT)" />
+    <polygon points="386,192 324,258 256,258" fill="url(#f4_rightB)" />
+    
+    <polygon points="338,348 256,258 324,258" fill="url(#f5_botR_T)" />
+    <polygon points="338,348 256,308 256,258" fill="url(#f6_botR_B)" />
+    
+    <polygon points="174,348 256,308 256,258" fill="url(#f7_botL_B)" />
+    <polygon points="174,348 188,258 256,258" fill="url(#f8_botL_T)" />
+    
+    <polygon points="126,192 188,258 256,258" fill="url(#f9_leftB)" />
+    <polygon points="126,192 214,178 256,258" fill="url(#f10_leftT)" />
+
+    
+    
+    <path d="M123 190 L213 176 L252 94" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85" />
+    
+    <path d="M260 94 L299 176 L389 190" fill="none" stroke="#FFF9C4" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+    
+    <line x1="256" y1="96" x2="256" y2="258" stroke="#FFFFE0" stroke-width="2.5" opacity="0.8" />
+    
+    <line x1="126" y1="192" x2="256" y2="258" stroke="#FFF9C4" stroke-width="2" opacity="0.6" />
+    
+    <circle cx="318" cy="316" r="18" fill="url(#twinkle)" />
+    <circle cx="318" cy="316" r="3" fill="#FFFFFF" />
+    
+    <circle cx="238" cy="148" r="2.2" fill="#FFFFFF" opacity="0.9" />
+    <circle cx="310" cy="218" r="2" fill="#FFFFFF" opacity="0.85" />
+    <circle cx="356" cy="248" r="2" fill="#FFFFFF" opacity="0.8" />
+    <circle cx="174" cy="214" r="2.2" fill="#FFFFFF" opacity="0.85" />
+  </g>
+</svg>
