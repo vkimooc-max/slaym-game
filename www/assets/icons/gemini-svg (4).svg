@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="stOuterRim" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#3B3128" />
+      <stop offset="100%" stop-color="#241D17" />
+    </linearGradient>
+
+    
+    <linearGradient id="stBevelTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#B0A292" />
+      <stop offset="40%" stop-color="#8C7E6F" />
+      <stop offset="80%" stop-color="#5C5045" />
+      <stop offset="100%" stop-color="#423830" />
+    </linearGradient>
+
+    
+    <linearGradient id="sf1" x1="70%" y1="10%" x2="30%" y2="90%">
+      <stop offset="0%" stop-color="#ABA093" />
+      <stop offset="100%" stop-color="#877A6C" />
+    </linearGradient>
+    <linearGradient id="sf2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#807366" />
+      <stop offset="100%" stop-color="#61554A" />
+    </linearGradient>
+    <linearGradient id="sf3" x1="10%" y1="20%" x2="90%" y2="80%">
+      <stop offset="0%" stop-color="#9E9183" />
+      <stop offset="100%" stop-color="#786B5E" />
+    </linearGradient>
+    <linearGradient id="sf4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B5E52" />
+      <stop offset="100%" stop-color="#4D4238" />
+    </linearGradient>
+    <linearGradient id="sf5" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#75685B" />
+      <stop offset="100%" stop-color="#594E43" />
+    </linearGradient>
+    <linearGradient id="sf6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5E5247" />
+      <stop offset="100%" stop-color="#423830" />
+    </linearGradient>
+    <linearGradient id="sf7" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6E6155" />
+      <stop offset="100%" stop-color="#4F443A" />
+    </linearGradient>
+    <linearGradient id="sf8" x1="100%" y1="20%" x2="0%" y2="80%">
+      <stop offset="0%" stop-color="#8A7D6F" />
+      <stop offset="100%" stop-color="#665A4E" />
+    </linearGradient>
+    <linearGradient id="sf9" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#786B5E" />
+      <stop offset="100%" stop-color="#54493F" />
+    </linearGradient>
+    <linearGradient id="sf10" x1="90%" y1="90%" x2="10%" y2="10%">
+      <stop offset="0%" stop-color="#9C8F81" />
+      <stop offset="100%" stop-color="#B5A798" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M256 38 
+           C269 38, 280 46, 285 57 L329 152 L433 167 
+           C454 170, 463 196, 448 211 L373 284 L390 388 
+           C394 409, 372 425, 353 415 L256 364 L159 415 
+           C140 425, 118 409, 122 388 L139 284 L64 211 
+           C49 196, 58 170, 79 167 L183 152 L227 57 
+           C232 46, 243 38, 256 38 Z" fill="url(#stOuterRim)" />
+
+  
+  <path d="M256 47 
+           C266 47, 274 53, 278 62 L322 158 L428 174 
+           C444 176, 451 195, 439 207 L363 281 L381 386 
+           C384 402, 368 414, 353 406 L256 355 L159 406 
+           C144 414, 128 402, 131 386 L149 281 L73 207 
+           C61 195, 68 176, 84 174 L190 158 L234 62 
+           C238 53, 246 47, 256 47 Z" fill="url(#stBevelTop)" />
+
+  
+  <path d="M256 72 
+           C262 72, 267 75, 270 81 L310 167 L405 181 
+           C415 182, 419 194, 412 201 L343 268 L359 363 
+           C361 373, 351 380, 342 375 L256 330 L170 375 
+           C161 380, 151 373, 153 363 L169 268 L100 201 
+           C93 194, 97 182, 107 181 L202 167 L242 81 
+           C245 75, 250 72, 256 72 Z" fill="#4D4238" />
+
+  
+  <path d="M256 86 
+           C260 86, 263 88, 265 92 L303 173 L392 186 
+           C399 187, 402 195, 397 200 L333 262 L348 351 
+           C349 358, 342 363, 336 360 L256 318 L176 360 
+           C170 363, 163 358, 164 351 L179 262 L115 200 
+           C110 195, 113 187, 120 186 L209 173 L247 92 
+           C249 88, 252 86, 256 86 Z" fill="#96897B" />
+
+  
+  <polygon points="256,94 256,260 212,178" fill="url(#sf1)" />
+  <polygon points="256,94 300,178 256,260" fill="url(#sf2)" />
+  <polygon points="390,192 256,260 300,178" fill="url(#sf3)" />
+  <polygon points="390,192 326,260 256,260" fill="url(#sf4)" />
+  <polygon points="341,352 256,260 326,260" fill="url(#sf5)" />
+  <polygon points="341,352 256,311 256,260" fill="url(#sf6)" />
+  <polygon points="171,352 256,311 256,260" fill="url(#sf7)" />
+  <polygon points="171,352 186,260 256,260" fill="url(#sf8)" />
+  <polygon points="122,192 186,260 256,260" fill="url(#sf9)" />
+  <polygon points="122,192 212,178 256,260" fill="url(#sf10)" />
+
+  
+  <line x1="256" y1="94" x2="256" y2="260" stroke="#B5A89A" stroke-width="2.5" opacity="0.55" />
+  <line x1="122" y1="192" x2="256" y2="260" stroke="#B5A89A" stroke-width="2" opacity="0.45" />
+  <line x1="390" y1="192" x2="256" y2="260" stroke="#A89B8C" stroke-width="2" opacity="0.4" />
+  <line x1="341" y1="352" x2="256" y2="260" stroke="#3B3128" stroke-width="2" opacity="0.5" />
+  <line x1="171" y1="352" x2="256" y2="260" stroke="#3B3128" stroke-width="2" opacity="0.5" />
+
+  
+  
+  <path d="M366 184 L352 194 L359 196 L354 201" fill="#4A3F35" stroke="#362D25" stroke-width="1" />
+  <path d="M353 195 L360 197" stroke="#ADA092" stroke-width="1.2" opacity="0.7" />
+
+  
+  <path d="M388 232 L372 246 L378 247" fill="#3B3128" />
+  <path d="M373 247 L379 248" stroke="#9C8E80" stroke-width="1.2" opacity="0.6" />
+
+  
+  <path d="M346 312 L334 323 L342 323" fill="#3B3128" />
+  <path d="M335 324 L343 324" stroke="#9E9082" stroke-width="1.2" opacity="0.7" />
+
+  
+  <path d="M294 358 L314 363 L308 366" fill="#3B3128" />
+
+  
+  <path d="M126 232 L145 241 L139 244 L147 248" fill="#3B3128" />
+  <path d="M144 242 L138 245" stroke="#A6988A" stroke-width="1.2" opacity="0.6" />
+
+  
+  <path d="M276 112 L286 128 L281 131 Z" fill="#594D42" opacity="0.7" />
+  <path d="M236 126 L228 142 L232 144 Z" fill="#8C7E70" opacity="0.6" />
+</svg>
